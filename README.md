@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Juan%20David%20J%C3%A1uregui&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Desarrollador%20de%20Software%20%C2%B7%20C%C3%BAcuta%2C%20Colombia&descAlignY=60&descSize=18&animation=fadeIn" alt="Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Juan%20David%20J%C3%A1uregui&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Desarrollador%20de%20Software%20%C2%B7%20Colombia&descAlignY=60&descSize=18&animation=fadeIn" alt="Banner" width="100%"/>
 
 <a href="https://github.com/JuanPyStar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Construyo+software+que+resuelve+problemas+reales;Estudiante+de+la+FESC+%7C+Desarrollo+de+Software;Aprendiendo+cada+d%C3%ADa%2C+publicando+cada+semana" alt="Typing SVG"/></a>
 
 <br/>
 
-![Ubicación](https://img.shields.io/badge/📍_Cúcuta,_Colombia-203a43?style=for-the-badge)
+![Ubicación](https://img.shields.io/badge/📍_Colombia-203a43?style=for-the-badge)
 ![Estudiante](https://img.shields.io/badge/🎓_FESC-2c5364?style=for-the-badge)
 ![Estado](https://img.shields.io/badge/Disponible_para_prácticas_y_proyectos-2ea44f?style=for-the-badge)
 
@@ -16,7 +16,7 @@
 
 ## 👋 Sobre mí
 
-Soy **Juan David**, estudiante de la **FESC** en Cúcuta. Desarrollo proyectos académicos, prácticas y proyectos propios, con foco en aplicaciones web limpias, accesibles y fáciles de mantener.
+Soy **Juan David**, estudiante de la **FESC**, en Colombia. Desarrollo proyectos académicos, prácticas y proyectos propios, con foco en aplicaciones web limpias, accesibles y fáciles de mantener.
 
 - 🔭 Trabajando en aplicaciones web y herramientas de automatización.
 - 🌱 Profundizando en arquitectura de software, calidad de código y despliegue en la nube.
@@ -29,15 +29,15 @@ Soy **Juan David**, estudiante de la **FESC** en Cúcuta. Desarrollo proyectos a
 
 **Lenguajes**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,php,cs,html,css&theme=dark" alt="Lenguajes"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,php,java,html,css,sqlite,bash&theme=dark" alt="Lenguajes"/>
 
-**Frameworks y entorno**
+**Entorno y herramientas de datos**
 
-<img src="https://skillicons.dev/icons?i=nodejs,react,dotnet,bootstrap,tailwind&theme=dark" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=nodejs,docker,debian,jupyter&theme=dark" alt="Frameworks"/>
 
-**Datos, nube y herramientas**
+**Bases de datos, nube y herramientas**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Herramientas"/>
+<img src="https://skillicons.dev/icons?i=postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Herramientas"/>
 
 </div>
 
@@ -66,6 +66,7 @@ Soy **Juan David**, estudiante de la **FESC** en Cúcuta. Desarrollo proyectos a
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-JuanPyStar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanPyStar)
+[![Email](https://img.shields.io/badge/Email-junda10jz@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junda10jz@gmail.com)
 
 </div>
 

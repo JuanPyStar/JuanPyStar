@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/banner.svg" alt="const dev = { name: Juan David Jáuregui, role: Software Developer, country: Colombia, studiesAt: FESC }" width="100%"/>
+
 <a href="https://github.com/JuanPyStar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Building+software+that+solves+real+problems;Web+%7C+n8n+%7C+AI+agents+%7C+Automation;Learning+every+day%2C+shipping+every+week" alt="Typing SVG"/></a>
 
 <br/>

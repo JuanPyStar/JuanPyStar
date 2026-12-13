@@ -1,0 +1,76 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Juan%20David%20J%C3%A1uregui&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Desarrollador%20de%20Software%20%C2%B7%20C%C3%BAcuta%2C%20Colombia&descAlignY=60&descSize=18&animation=fadeIn" alt="Banner" width="100%"/>
+
+<a href="https://github.com/JuanPyStar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Construyo+software+que+resuelve+problemas+reales;Estudiante+de+la+FESC+%7C+Desarrollo+de+Software;Aprendiendo+cada+d%C3%ADa%2C+publicando+cada+semana" alt="Typing SVG"/></a>
+
+<br/>
+
+![Ubicación](https://img.shields.io/badge/📍_Cúcuta,_Colombia-203a43?style=for-the-badge)
+![Estudiante](https://img.shields.io/badge/🎓_FESC-2c5364?style=for-the-badge)
+![Estado](https://img.shields.io/badge/Disponible_para_prácticas_y_proyectos-2ea44f?style=for-the-badge)
+
+</div>
+
+---
+
+## 👋 Sobre mí
+
+Soy **Juan David**, estudiante de la **FESC** en Cúcuta. Desarrollo proyectos académicos, prácticas y proyectos propios, con foco en aplicaciones web limpias, accesibles y fáciles de mantener.
+
+- 🔭 Trabajando en aplicaciones web y herramientas de automatización.
+- 🌱 Profundizando en arquitectura de software, calidad de código y despliegue en la nube.
+- 🤝 Abierto a colaborar en proyectos, prácticas profesionales y oportunidades junior.
+- 💬 Pregúntame sobre desarrollo web, bases de datos o cómo organizar proyectos.
+
+## 🛠️ Tecnologías
+
+<div align="center">
+
+**Lenguajes**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,php,cs,html,css&theme=dark" alt="Lenguajes"/>
+
+**Frameworks y entorno**
+
+<img src="https://skillicons.dev/icons?i=nodejs,react,dotnet,bootstrap,tailwind&theme=dark" alt="Frameworks"/>
+
+**Datos, nube y herramientas**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Herramientas"/>
+
+</div>
+
+## 📊 Estadísticas
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JuanPyStar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7&icon_color=4FC3F7" alt="Estadísticas de GitHub"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanPyStar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7" alt="Lenguajes principales"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=JuanPyStar&theme=tokyonight&hide_border=true&background=0f2027&ring=4FC3F7&fire=4FC3F7&currStreakLabel=4FC3F7" alt="Racha de contribuciones"/>
+
+</div>
+
+## 🧭 Cómo trabajo
+
+| Principio | En la práctica |
+|---|---|
+| **Simple primero** | Reutilizo lo que ya existe y escribo el mínimo código que resuelve el problema. |
+| **Calidad** | Validación, manejo de errores y pruebas donde la lógica lo exige. |
+| **Accesibilidad** | Contraste, navegación con teclado y etiquetas ARIA desde el diseño. |
+| **Documentación** | Decisiones y errores resueltos quedan registrados para no repetirlos. |
+
+## 📫 Contacto
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-JuanPyStar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanPyStar)
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer" width="100%"/>
+
+</div>

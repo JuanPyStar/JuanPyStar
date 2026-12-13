@@ -56,6 +56,16 @@ I'm **Juan David**, a software developer and student at **FESC**, in Colombia. I
 
 `PHP` · `MySQL` · `n8n` · `AI agents` · `Redis` · `WebSocket` · `Docker` · `VPS`
 
+## 📌 Pinned projects
+
+<div align="center">
+
+<a href="https://github.com/JuanPyStar/GasControl"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanPyStar&repo=GasControl&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7&icon_color=4FC3F7" alt="GasControl"/></a>
+<a href="https://github.com/JuanPyStar/Hackaton_2026"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanPyStar&repo=Hackaton_2026&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7&icon_color=4FC3F7" alt="Hackaton_2026"/></a>
+<a href="https://github.com/JuanPyStar/POS-JJ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanPyStar&repo=POS-JJ&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7&icon_color=4FC3F7" alt="POS-JJ"/></a>
+
+</div>
+
 ## 📊 Stats
 
 <div align="center">
@@ -80,6 +90,7 @@ I'm **Juan David**, a software developer and student at **FESC**, in Colombia. I
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_David_Jáuregui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-david-j%C3%A1uregui-2141a131a)
 [![GitHub](https://img.shields.io/badge/GitHub-JuanPyStar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanPyStar)
 [![Email](https://img.shields.io/badge/Email-jundav10jz@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jundav10jz@gmail.com)
 

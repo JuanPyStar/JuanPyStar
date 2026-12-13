@@ -18,7 +18,7 @@
 
 Soy **Juan David**, estudiante de la **FESC**, en Colombia. Desarrollo proyectos académicos, prácticas y proyectos propios, con foco en aplicaciones web limpias, accesibles y fáciles de mantener.
 
-- 🔭 Trabajando en aplicaciones web y herramientas de automatización.
+- 🔭 Trabajando en aplicaciones web, automatizaciones con n8n y agentes de IA.
 - 🌱 Profundizando en arquitectura de software, calidad de código y despliegue en la nube.
 - 🤝 Abierto a colaborar en proyectos, prácticas profesionales y oportunidades junior.
 - 💬 Pregúntame sobre desarrollo web, bases de datos o cómo organizar proyectos.
@@ -33,13 +33,27 @@ Soy **Juan David**, estudiante de la **FESC**, en Colombia. Desarrollo proyectos
 
 **Entorno y herramientas de datos**
 
-<img src="https://skillicons.dev/icons?i=nodejs,docker,debian,jupyter&theme=dark" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=nodejs,docker,debian,jupyter,redis,mysql&theme=dark" alt="Frameworks"/>
+
+**Automatización e IA**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Agentes IA](https://img.shields.io/badge/Agentes_IA-6e40c9?style=for-the-badge&logo=openai&logoColor=white)
+![Automatizaciones](https://img.shields.io/badge/Automatizaciones-0d7377?style=for-the-badge&logo=zapier&logoColor=white)
+![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 **Bases de datos, nube y herramientas**
 
 <img src="https://skillicons.dev/icons?i=postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Herramientas"/>
 
 </div>
+
+## 🚀 Proyecto destacado
+
+**Sistema de gestión con chatbot de IA por WhatsApp**: panel web en PHP (MVC) con chats, tickets, calendario y auditoría, conectado a flujos de **n8n** con un **agente de IA** que atiende por WhatsApp y pasa a un asesor humano cuando hace falta.
+
+`PHP` · `MySQL` · `n8n` · `Agentes IA` · `Redis` · `WebSocket` · `Docker` · `VPS`
 
 ## 📊 Estadísticas
 

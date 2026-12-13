@@ -48,6 +48,17 @@ I'm **Juan David**, a software developer and student at **FESC**, in Colombia. I
 
 <img src="https://skillicons.dev/icons?i=postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Tools"/>
 
+**Also**
+
+![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Scrum](https://img.shields.io/badge/Agile_%7C_Scrum-0052CC?style=for-the-badge)
+![UX](https://img.shields.io/badge/UX_%7C_Wireframing-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Responsive](https://img.shields.io/badge/Responsive_Web_%7C_Flexbox-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Soft skills:** leadership · teamwork · communication
+
 </div>
 
 ## 🚀 Featured project
@@ -65,6 +76,16 @@ I'm **Juan David**, a software developer and student at **FESC**, in Colombia. I
 <a href="https://github.com/JuanPyStar/POS-JJ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanPyStar&repo=POS-JJ&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4FC3F7&icon_color=4FC3F7" alt="POS-JJ"/></a>
 
 </div>
+
+## 🎓 Certifications
+
+| Certification | Issuer | Date |
+|---|---|---|
+| Spring Boot & Angular | Dev Senior Code | Mar 2026 |
+| Scrum methodology for software development projects | SENA | Dec 2024 |
+| Programming Bootcamp | Asoandes | Dec 2024 |
+| Developing interpersonal skills | IBM (Coursera) | Oct 2024 |
+| Network security | Cisco (Coursera) | Oct 2024 |
 
 ## 📊 Stats
 

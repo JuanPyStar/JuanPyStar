@@ -1,61 +1,49 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="const dev = { nombre: Juan David Jáuregui, rol: Desarrollador de Software, pais: Colombia }" width="100%"/>
+<img src="./assets/banner.svg" alt="const dev = { name: Juan David Jáuregui, role: Software Developer, country: Colombia, focus: web, n8n, AI agents }" width="100%"/>
 
-<a href="https://github.com/JuanPyStar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Construyo+software+que+resuelve+problemas+reales;Estudiante+de+la+FESC+%7C+Desarrollo+de+Software;Aprendiendo+cada+d%C3%ADa%2C+publicando+cada+semana" alt="Typing SVG"/></a>
+<a href="https://github.com/JuanPyStar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Building+software+that+solves+real+problems;Web+%7C+n8n+%7C+AI+agents+%7C+Automation;Learning+every+day%2C+shipping+every+week" alt="Typing SVG"/></a>
 
 <br/>
 
-![Ubicación](https://img.shields.io/badge/📍_Colombia-203a43?style=for-the-badge)
-![Estudiante](https://img.shields.io/badge/🎓_FESC-2c5364?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Disponible_para_prácticas_y_proyectos-2ea44f?style=for-the-badge)
+![Location](https://img.shields.io/badge/📍_Colombia-203a43?style=for-the-badge)
+![Student](https://img.shields.io/badge/🎓_FESC-2c5364?style=for-the-badge)
+![Status](https://img.shields.io/badge/Open_to_internships_and_projects-2ea44f?style=for-the-badge)
+
 
 </div>
 
----
+<img src="./assets/about.svg" alt="About me: software developer and FESC student in Colombia. Working on web apps, n8n automations and AI agents. Learning software architecture, code quality and cloud deployment. Open to collaborations, internships and junior roles. Languages: Spanish (native)." width="100%"/>
 
-## 👋 Sobre mí
+<img src="./assets/featured.svg" alt="Featured project: AI WhatsApp chatbot and management system. PHP MVC web panel with chats, tickets, calendar and audit log connected to n8n workflows; an AI agent answers on WhatsApp and hands over to a human advisor. Stack: PHP, MySQL, n8n, AI agents, Redis, WebSocket, Docker, VPS." width="100%"/>
 
-Soy **Juan David**, estudiante de la **FESC**, en Colombia. Desarrollo proyectos académicos, prácticas y proyectos propios, con foco en aplicaciones web limpias, accesibles y fáciles de mantener.
-
-- 🔭 Trabajando en aplicaciones web, automatizaciones con n8n y agentes de IA.
-- 🌱 Profundizando en arquitectura de software, calidad de código y despliegue en la nube.
-- 🤝 Abierto a colaborar en proyectos, prácticas profesionales y oportunidades junior.
-- 💬 Pregúntame sobre desarrollo web, bases de datos o cómo organizar proyectos.
-
-## 🛠️ Tecnologías
+<img src="./assets/h_tech.svg" alt="tech_stack" width="100%"/>
 
 <div align="center">
 
-**Lenguajes**
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,html,css,sqlite,bash&theme=dark" alt="Lenguajes"/>
 
-**Entorno y herramientas de datos**
+**Runtime & data tools**
 
 <img src="https://skillicons.dev/icons?i=nodejs,docker,debian,jupyter,redis,mysql&theme=dark" alt="Frameworks"/>
 
-**Automatización e IA**
+**Automation & AI**
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Agentes IA](https://img.shields.io/badge/Agentes_IA-6e40c9?style=for-the-badge&logo=openai&logoColor=white)
-![Automatizaciones](https://img.shields.io/badge/Automatizaciones-0d7377?style=for-the-badge&logo=zapier&logoColor=white)
+![Agentes IA](https://img.shields.io/badge/AI_Agents-6e40c9?style=for-the-badge&logo=openai&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-0d7377?style=for-the-badge&logo=zapier&logoColor=white)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-**Bases de datos, nube y herramientas**
+**Databases, cloud & tools**
 
 <img src="https://skillicons.dev/icons?i=postgres,cloudflare,git,github,vscode,obsidian,figma&theme=dark" alt="Herramientas"/>
 
 </div>
 
-## 🚀 Proyecto destacado
-
-**Sistema de gestión con chatbot de IA por WhatsApp**: panel web en PHP (MVC) con chats, tickets, calendario y auditoría, conectado a flujos de **n8n** con un **agente de IA** que atiende por WhatsApp y pasa a un asesor humano cuando hace falta.
-
-`PHP` · `MySQL` · `n8n` · `Agentes IA` · `Redis` · `WebSocket` · `Docker` · `VPS`
-
-## 📊 Estadísticas
+<img src="./assets/h_stats.svg" alt="github_stats" width="100%"/>
 
 <div align="center">
 
@@ -66,26 +54,13 @@ Soy **Juan David**, estudiante de la **FESC**, en Colombia. Desarrollo proyectos
 
 </div>
 
-## 🧭 Cómo trabajo
+<img src="./assets/principles.svg" alt="How I work: simple first, quality, accessibility and documentation." width="100%"/>
 
-| Principio | En la práctica |
-|---|---|
-| **Simple primero** | Reutilizo lo que ya existe y escribo el mínimo código que resuelve el problema. |
-| **Calidad** | Validación, manejo de errores y pruebas donde la lógica lo exige. |
-| **Accesibilidad** | Contraste, navegación con teclado y etiquetas ARIA desde el diseño. |
-| **Documentación** | Decisiones y errores resueltos quedan registrados para no repetirlos. |
-
-## 📫 Contacto
+<img src="./assets/h_contact.svg" alt="contact" width="100%"/>
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-JuanPyStar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanPyStar)
 [![Email](https://img.shields.io/badge/Email-jundav10jz@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jundav10jz@gmail.com)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer" width="100%"/>
 
 </div>
